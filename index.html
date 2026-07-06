@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio personal de un desarrollador web" />
+    <title>Portfolio | Santiago Paredes</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav container">
+        <a href="#home" class="brand">Santiago Paredes</a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+          ☰
+        </button>
+        <div class="nav-links">
+          <a href="#about">Sobre mí</a>
+          <a href="#projects">Proyectos</a>
+          <a href="#skills">Habilidades</a>
+          <a href="#contact">Contacto</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero container">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Backend & QA</p>
+          <h1>Diseño soluciones robustas y valido calidad con enfoque en resultados.</h1>
+          <p class="hero-text">
+            Me especializo en desarrollar servicios backend confiables, automatizar pruebas
+            y asegurar que cada entrega cumpla con los estándares de calidad.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">Ver proyectos</a>
+            <a class="btn secondary" href="#contact">Contactar</a>
+          </div>
+        </div>
+        
+        <div class="hero-card reveal">
+         <div class="hero-card-image">
+            <img src="perfil.png" alt="Foto de perfil de Santiago Paredes" loading="lazy" />
+          </div>
+          <h3>Áreas de impacto:</h3>
+          <ul>
+            <li>APIs y servicios backend</li>
+            <li>Pruebas funcionales y automatizadas</li>
+            <li>Control de calidad y detección de bugs</li>
+            <li>Mejora de procesos de desarrollo</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="about" class="section container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Sobre mí</p>
+          <h2>Combino desarrollo backend con rigor en calidad para entregar software confiable.</h2>
+        </div>
+        <div class="about-grid reveal">
+          <p>
+          Tecnólogo en Análisis y Desarrollo de Sistemas y estudiante de Ingeniería de Sistemas con experiencia en soporte técnico, telecomunicaciones y automatización de procesos. He brindado soporte a usuarios internos y clientes finales, gestionando incidencias, resolviendo problemas de hardware, software, redes y aplicaciones, además de participar en proyectos de implementación tecnológica y optimización de procesos empresariales. Mi formación en desarrollo de software me permite comprender el ciclo de vida de las aplicaciones, identificar fallos con rapidez y colaborar eficazmente con equipos técnicos para ofrecer soluciones oportunas. Me destaco por mi pensamiento analítico, orientación al servicio, comunicación efectiva y capacidad para adaptarme a nuevos retos tecnológicos. Mi propósito es contribuir al crecimiento de la organización mediante un soporte eficiente, la mejora continua y una experiencia excepcional para los usuarios.
+          </p>
+        </div>
+      </section>
+
+      <section id="projects" class="section container">
+        <div class="section-heading">
+          <p class="eyebrow">Proyectos</p>
+          <h2>Experiencias que muestran mi perfil técnico y de calidad.</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <h3>API de pagos</h3>
+            <p>Desarrollo de servicios backend con lógica empresarial y manejo de errores.</p>
+            <span>Node.js • REST • SQL</span>
+          </article>
+          <article class="project-card reveal">
+            <h3>Suite de pruebas</h3>
+            <p>Automatización de pruebas funcionales y validación de flujos críticos.</p>
+            <span>QA • Selenium • Postman</span>
+          </article>
+          <article class="project-card reveal">
+            <h3>Mejora de procesos</h3>
+            <p>Definición de estrategias de testing y control de calidad para entregas seguras.</p>
+            <span>Testing • Reportes • Ciclo de vida</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section container">
+        <div class="section-heading">
+          <p class="eyebrow">Habilidades</p>
+          <h2>Herramientas y tecnologías con las que trabajo.</h2>
+        </div>
+        <div class="skills-list reveal">
+          <span>Soporte técnico</span>
+          <span>Gestión de tickets TI</span>
+          <span>Mantenimiento de sistemas</span>
+          <span>OsTicket</span>
+          <span>SAP</span>
+          <span>WMS</span>
+          <span>Office</span>
+          <span>Google Sheets avanzado</span>
+          <span>JavaScript</span>
+          <span>TypeScript</span>
+          <span>Python</span>
+          <span>AppSheet</span>
+          <span>React.js</span>
+          <span>Node.js</span>
+          <span>Next.js</span>
+          <span>Express</span>
+          <span>Git</span>
+          <span>Visual Studio Code</span>
+          <span>PostgreSQL</span>
+          <span>MySQL</span>
+          <span>MongoDB</span>
+          <span>Mantenimiento de bases de datos</span>
+          <span>Análisis de inventarios/datos</span>
+          <span>Scrum</span>
+          <span>Cascada</span>
+        </div>
+      </section>
+
+      <section id="contact" class="section container">
+        <div class="contact-card reveal">
+          <p class="eyebrow">Contacto</p>
+          <h2>Hablemos de tu próximo proyecto o desafío de calidad.</h2>
+          <p>Si buscas a alguien que combine backend sólido con una mentalidad de QA y mejora continua, estaré encantado de colaborar.</p>
+          <div class="social-stickers">
+            <a class="social-sticker linkedin" href="https://www.linkedin.com/in/santiagoparedessoftwar3/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 8.98h5V24H0V8.98zm7.5 0h4.77v2.12h.07c.66-1.26 2.28-2.58 4.7-2.58 5.02 0 5.95 3.3 5.95 7.6V24h-5V15.8c0-1.95-.04-4.46-2.72-4.46-2.72 0-3.14 2.12-3.14 4.32V24h-5V8.98z"/>
+                </svg>
+              </span>
+            </a>
+            <a class="social-sticker github" href="https://github.com/Spsantiago" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 1C5.92 1 1 5.92 1 12c0 4.86 3.14 8.98 7.49 10.44.55.1.75-.24.75-.53 0-.26-.01-1.12-.01-2.03-3.04.66-3.68-1.47-3.68-1.47-.5-1.28-1.22-1.62-1.22-1.62-.99-.67.08-.66.08-.66 1.1.08 1.68 1.13 1.68 1.13.97 1.66 2.55 1.18 3.17.9.1-.7.38-1.18.69-1.45-2.43-.28-4.99-1.22-4.99-5.42 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.92 0 0 .92-.29 3.01 1.12A10.4 10.4 0 0112 5.8c.93.01 1.87.13 2.75.39 2.08-1.41 3-1.12 3-1.12.6 1.52.23 2.64.12 2.92.7.77 1.12 1.75 1.12 2.95 0 4.21-2.57 5.13-5.01 5.4.4.35.76 1.04.76 2.1 0 1.52-.01 2.74-.01 3.11 0 .29.2.64.76.53C19.86 20.98 23 16.86 23 12c0-6.08-4.92-11-11-11z"/>
+                </svg>
+              </span>
+            </a>
+            <a class="social-sticker mail" href="mailto:spsantiago0410@gmail.com" aria-label="Correo">
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Santiago Paredes. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
